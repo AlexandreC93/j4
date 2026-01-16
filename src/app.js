@@ -1,16 +1,16 @@
-const express = require('express');
-const passport = require('passport');
-const sanitizer = require('./middlewares/sanitizer');
-const securityMiddleware = require('./middlewares/security');
-const { globalLimiter } = require('./middlewares/rateLimiter');
-const errorHandler = require('./middlewares/errorHandler');
-const authRoutes = require('./modules/auth/auth.routes');
-const jwtStrategy = require('./config/passport');
+// const express = require('express');
+// const passport = require('passport');
+// const sanitizer = require('./middlewares/sanitizer');
+// const securityMiddleware = require('./middlewares/security');
+// const { globalLimiter } = require('./middlewares/rateLimiter');
+// const errorHandler = require('./middlewares/errorHandler');
+// const authRoutes = require('./modules/auth/auth.routes');
+// const jwtStrategy = require('./config/passport');
 
 const app = express();
 
 
-
+console.log("test");
 
 app.use(securityMiddleware);
 app.use(globalLimiter);
